@@ -1,0 +1,37 @@
+// Брейкпоинты (mobile-first)
+$breakpoints: (
+  mobile: 480px,
+  tablet: 768px,
+  desktop: 960px,
+  desktop-large: 1200px,
+  desktop-xl: 1440px
+);
+
+// Цвета
+$primary-green: #3EB57C;
+$text-primary: #4a5568;
+$text-secondary: #64748b;
+$text-dark: #1a365d;
+$text-muted: #374151;
+$text-disabled: #9ca3af;
+$bg-light: #f5f5f5;
+$bg-white: #ffffff;
+$bg-hover: #f9fafb;
+$bg-disabled: #f3f4f6;
+$border-light: #d1d5db;
+$border-hover: #9ca3af;
+$bg-sidebar: linear-gradient(135deg, rgba(174, 228, 178, 0.3) 0%, rgba(149, 208, 161, 0.3) 100%);
+$bg-slider: #CBD5E0;
+$color-success: #059669;
+
+// Размеры
+$max-width: 1440px;
+$border-radius: 12px;
+$border-radius-small: 8px;
+$border-radius-large: 25px;
+
+// Отступы
+$spacing-xs: 8px;
+$spacing-sm: 16px;
+$spacing-md: 24px;
+$spacing-lg: 40px;
